@@ -1,20 +1,12 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Main.java to edit this template
- */
 package HLYStudyProgram;
 
 /**
  *
- * @author EdHe0812
+ * @author EdHe0812, YaLad0038, JoYao0601
  */
 public class HLYStudyProgram {
-
-    /**
-     * @param args the command line arguments
-     */
     public static void main(String[] args) {
-        // TODO code application logic here
+        System.out.println("Hi Test max");
     }
     
 }
