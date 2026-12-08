@@ -76,7 +76,7 @@ public class HLYStudyProgram {
             int choice = JOptionPane.showOptionDialog(null,
                     "What do you want to do?", 
                     "Choice", 
-                    JOptionPane.DEFAULT_OPTION, 
+                    JOptionPane.DEFAULT_OPTION,  
                     JOptionPane.WARNING_MESSAGE, 
                     null, 
                     buttonOptions, 
