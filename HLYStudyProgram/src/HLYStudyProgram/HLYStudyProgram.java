@@ -26,11 +26,12 @@ public class HLYStudyProgram {
     public static void arrayLoader(){
         try {
             File f = new File("src/HLYStudyProgram/questions.txt");
-            
+            Scanner s = new Scanner(f);
             Questions[] questionArray = new Questions[10];
             
         } catch (FileNotFoundException e) {
-            
+            JOptionPane.showInputDialog("null", "File not found exception");
+            System.out.println("hi eddie");
         }
     }
     
