@@ -4,6 +4,7 @@ import javax.swing.JOptionPane;
 import java.util.Scanner;
 import java.io.File;
 import java.io.FileNotFoundException;
+import java.util.ArrayList;
 
 /**
  *
@@ -12,6 +13,7 @@ import java.io.FileNotFoundException;
 public class HLYStudyProgram {
     
     private static void quiz(Questions [] questionArray) {
+        int [] wrongQuestions = 
         String [] options = {"A", "B", "C", "D"};
         for(int i = 0; i < questionArray.length; i++){
             int choice = JOptionPane.showOptionDialog(null,
@@ -22,7 +24,9 @@ public class HLYStudyProgram {
                     null, 
                     options, 
                     options[3]);
-            
+            if(choice == questionArray[i].getAnswer()){
+                
+            }
         }
     }
 
@@ -40,9 +44,14 @@ public class HLYStudyProgram {
             Scanner s = new Scanner(f);
             
             
-            //while(s.nextLine()){
-                System.out.println("Hit Honyny");
-            //}
+
+            
+            int index = 0;
+            while(s.hasNextLine()){
+                String questionString = s.nextLine() + "\nA: " + s.nextLine() + "\nB: " + s.nextLine() + "\n" + s.nextLine() + "\n" + s.nextLine();
+                int correct = Integer.parseInt(s.nextLine());
+                questionArray[index];
+            }
             
         } catch (FileNotFoundException e) {
             JOptionPane.showInputDialog("null", "File not found exception");
