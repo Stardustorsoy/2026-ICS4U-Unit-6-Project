@@ -26,8 +26,13 @@ public class HLYStudyProgram {
     public static void arrayLoader(){
         try {
             File f = new File("src/HLYStudyProgram/questions.txt");
+            Scanner s = new Scanner(f);
             
             Questions[] questionArray = new Questions[10];
+            
+            while(s.nextLine()){
+                System.out.println("Hit Honyny");
+            }
             
         } catch (FileNotFoundException e) {
         }
