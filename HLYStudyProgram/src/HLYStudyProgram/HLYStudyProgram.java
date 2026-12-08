@@ -11,8 +11,19 @@ import java.io.FileNotFoundException;
  */
 public class HLYStudyProgram {
     
-    private static void quiz() {
-        
+    private static void quiz(Questions [] questionArray) {
+        String [] options = {"A", "B", "C", "D"};
+        for(int i = 0; i < questionArray.length; i++){
+            int choice = JOptionPane.showOptionDialog(null,
+                    "Choose the best option: \n" + questionArray[i].getQuestion(), 
+                    "Quiz", 
+                    JOptionPane.DEFAULT_OPTION, 
+                    JOptionPane.WARNING_MESSAGE, 
+                    null, 
+                    options, 
+                    options[3]);
+            
+        }
     }
 
     private static void studyNotes() {
@@ -23,11 +34,15 @@ public class HLYStudyProgram {
         }
     }
     
-    public static void arrayLoader(){
+    public static void arrayLoader(Questions [] questionArray){
         try {
             File f = new File("src/HLYStudyProgram/questions.txt");
             Scanner s = new Scanner(f);
-            Questions[] questionArray = new Questions[10];
+            
+            
+            //while(s.nextLine()){
+                System.out.println("Hit Honyny");
+            //}
             
         } catch (FileNotFoundException e) {
             JOptionPane.showInputDialog("null", "File not found exception");
@@ -36,7 +51,8 @@ public class HLYStudyProgram {
     }
     
     public static void main(String[] args) {
-        arrayLoader();
+        Questions[] questionArray = new Questions[10];
+        arrayLoader(questionArray);
         
         while(true){
             String[] buttonOptions = {"Quiz", "Study Guide"};
@@ -48,11 +64,11 @@ public class HLYStudyProgram {
                     null, 
                     buttonOptions, 
                     buttonOptions[0]);
-            if(choice == 1){
-                //Quiz code
-                quiz();
+            if(choice == 0){
+                
+                quiz(questionArray);
             }
-            else if(choice == 2){
+            else if(choice == 1){
                 //Study guide code
                 studyNotes();
             }
