@@ -31,7 +31,7 @@ public class HLYStudyProgram {
             Questions[] questionArray = new Questions[10];
             
             while(s.hasNextLine()){
-                String questionText = "";
+                String questionText = "";  
                 
             }
             
