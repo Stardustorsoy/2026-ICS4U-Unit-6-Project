@@ -30,8 +30,11 @@ public class HLYStudyProgram {
             
             Questions[] questionArray = new Questions[10];
             
-            while(s.nextLine()){
-                System.out.println("Hit Honyny");
+            int index = 0;
+            while(s.hasNextLine()){
+                String questionString = s.nextLine() + "\n" + s.nextLine() + "\n" + s.nextLine() + "\n" + s.nextLine() + "\n" + s.nextLine();
+                int correct = Integer.parseInt(s.nextLine());
+                questionArray[index] = 
             }
             
         } catch (FileNotFoundException e) {
