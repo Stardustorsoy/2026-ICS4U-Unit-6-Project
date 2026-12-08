@@ -32,9 +32,9 @@ public class HLYStudyProgram {
             
             int index = 0;
             while(s.hasNextLine()){
-                String questionString = s.nextLine() + "\n" + s.nextLine() + "\n" + s.nextLine() + "\n" + s.nextLine() + "\n" + s.nextLine();
+                String questionString = s.nextLine() + "\nA. " + s.nextLine() + "\nB. " + s.nextLine() + "\nC. " + s.nextLine() + "\nD. " + s.nextLine();
                 int correct = Integer.parseInt(s.nextLine());
-                questionArray[index] = 
+                questionArray[index] = new Questions(questionString, correct, true, "Blank");
             }
             
         } catch (FileNotFoundException e) {
