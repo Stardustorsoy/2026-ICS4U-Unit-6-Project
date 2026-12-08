@@ -3,26 +3,31 @@ Software Development Life Cycle
 Super Duper Lucky Code
 Software Developer Life Cycle
 Super Dangerous Little Code
+Incorrect. Try to memorize that it's the life cycle of the development, not the developer.
 What is an example of a method of the SDLC?
 Mountain
 Tree
 Waterfall
 Pond
+Incorrect. Important to know that it's known as the waterfall because it looks like a waterfall.
 What is the correct order for the SDLC?
 Analysis, Design, Implementation, Testing, Deployment and Maintenance
 Analysis, Design, Interface, Testing, Deployment and Maintenance
 Analyze, Development, Interface, Testing, Deployment and Maintenance
 Analyze, Design, Implementation, Testing, Deployment and Maintenance
+This is just elementary software development life cycle knowledge. Know better next time.
 What stage of the SDLC takes the longest time?
 Integration
 Design
 Maintenance 
 Analysis
+Maintenance takes longest as it is over long periods of time after the program is completed.
 What is the point of planning projects beforehand?
 It guarantees that there will be no issues later
 It helps to catch flaws when they are cheaper and easier to fix
 To skip any commenting later in the project since the planning of the project is the same
 To make team collaboration easier
+The earlier you catch flaws, the cheaper and easier to fix.
 What is the point of using a Gantt chart?
 To create more works for others
 To help visualize progress 
