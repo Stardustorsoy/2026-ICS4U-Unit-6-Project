@@ -6,7 +6,7 @@ package HLYStudyProgram;
  */
 public class HLYStudyProgram {
     public static void main(String[] args) {
-        System.out.println("Hi Test max");
+        System.out.println("Hi Test max"); 
     }
     
 }
