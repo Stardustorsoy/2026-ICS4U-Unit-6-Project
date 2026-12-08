@@ -13,7 +13,7 @@ import java.util.ArrayList;
 public class HLYStudyProgram {
     
     private static void quiz(Questions [] questionArray) {
-        int [] wrongQuestions = 
+        ArrayList <Integer> wrongQuestions = new ArrayList <Integer> ();
         String [] options = {"A", "B", "C", "D"};
         for(int i = 0; i < questionArray.length; i++){
             int choice = JOptionPane.showOptionDialog(null,
@@ -24,10 +24,18 @@ public class HLYStudyProgram {
                     null, 
                     options, 
                     options[3]);
-            if(choice == questionArray[i].getAnswer()){
-                
+            if(choice != questionArray[i].getAnswer()){
+                wrongQuestions.add(i);
             }
         }
+        String feedbackMsg = "";
+        if(wrongQuestions.size() != 0){
+            feedbackMsg += "Score: " + (questionArray.length-wrongQuestions.size()) + "/" + questionArray.length;
+            for(int i = 0; i < wrongQuestions.size(); i++){
+               feedbackMsg += questionArray[wrongQuestions.get(i)].getFeedback() + "\n";
+            }
+        }
+        JOptionPane.showMessageDialog(null, feedbackMsg, "Quiz Feedback", JOptionPane.INFORMATION_MESSAGE);
     }
 
     private static void studyNotes() {
