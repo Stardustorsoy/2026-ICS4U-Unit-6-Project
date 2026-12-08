@@ -16,11 +16,25 @@ public class HLYStudyProgram {
     }
 
     private static void studyNotes() {
-        String[] studyGuideOptions = {"Back"};
-        int choice = JOptionPane.showOptionDialog(null, "PUT STUDY UIDE STUFF FROM FILE",  "Study Guide", JOptionPane.DEFAULT_OPTION, JOptionPane.INFORMATION_MESSAGE, null, studyGuideOptions, studyGuideOptions[0]);
-        if(choice == 1){
-            return;
+        try {
+            File f = new File("src/HLYStudyProgram/notes.txt");
+            Scanner s = new Scanner(f);
+            String output = "";
+            
+            while(s.hasNextLine()){
+                output += s.nextLine();
+            }
+            
+            String[] studyGuideOptions = {"Back"};
+            int choice = JOptionPane.showOptionDialog(null, output,  "Study Guide", JOptionPane.DEFAULT_OPTION, JOptionPane.INFORMATION_MESSAGE, null, studyGuideOptions, studyGuideOptions[0]);
+            if(choice == 1){
+                return;
+            }
+        } catch (FileNotFoundException e) {
+            System.out.println("Error: " + e);
         }
+        
+        
     }
     
     public static void arrayLoader(){
@@ -38,6 +52,7 @@ public class HLYStudyProgram {
             }
             
         } catch (FileNotFoundException e) {
+            System.out.println("Error: " + e);
         }
     }
     
