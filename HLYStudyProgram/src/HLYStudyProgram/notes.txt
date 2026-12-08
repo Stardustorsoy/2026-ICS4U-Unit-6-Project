@@ -1,0 +1,15 @@
+Software Development Life Cycle Notes
+\nThe Software Development Process
+\nCreating software requires organization and planning
+\nA view of the software development process is the ‘software development life cycle'
+\nWaterfall Model
+\nAn example of the SDLC is the waterfall model
+\ndeveloped by Dr. Winston Royce in 1970 based on his experience developing software for spacecraft mission planning
+\nConsists of: Problem Statement, Analysis, Design, Implementation, Integration / Test, Maintenance
+\nGantt Chart
+\nA tool used by people working on a large project. 
+\nHelps project managers with visualizing. scheduling, and tracking progress of projects
+\nDeveloped by mechanical engineer Henry Gantt in the 1910’s
+\nUnified Modelling Language
+\nVisually specifies parts of a system
+\nHelps describe complex software designs easily

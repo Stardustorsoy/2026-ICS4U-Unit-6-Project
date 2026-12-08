@@ -25,7 +25,7 @@ public class HLYStudyProgram {
     
     public static void arrayLoader(){
         try {
-            
+            Questions[] questionArray = new Questions();
         } catch (FileNotFoundException e) {
         }
     }
