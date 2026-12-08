@@ -1,6 +1,9 @@
 package HLYStudyProgram;
 
 import javax.swing.JOptionPane;
+import java.util.Scanner;
+import java.io.File;
+import java.io.FileNotFoundException;
 
 /**
  *
@@ -20,8 +23,25 @@ public class HLYStudyProgram {
         }
     }
     
+    public static void arrayLoader(){
+        try {
+            File f = new File("src/HLYStudyProgram/questions.txt");
+            Scanner s = new Scanner(f);
+            
+            Questions[] questionArray = new Questions[10];
+            
+            while(s.hasNextLine()){
+                String questionText = "";
+                
+            }
+            
+        } catch (FileNotFoundException e) {
+        }
+    }
+    
     public static void main(String[] args) {
-      
+        arrayLoader();
+        
         while(true){
             String[] buttonOptions = {"Quiz", "Study Guide"};
             int choice = JOptionPane.showOptionDialog(null,
