@@ -45,7 +45,7 @@ public class HLYStudyProgram {
             String output = "";
             
             while(s.hasNextLine()){
-                output += s.nextLine();
+                output += s.nextLine() + "\n";
             }
             
             String[] studyGuideOptions = {"Back"};
@@ -59,7 +59,8 @@ public class HLYStudyProgram {
         
     }
     
-    public static void arrayLoader(Question [] questionArray){
+    public static Question[] arrayLoader(){
+        Question [] questionArray = new Question [10];
         try {
             File f = new File("src/HLYStudyProgram/questions.txt");
             Scanner s = new Scanner(f);
@@ -69,18 +70,24 @@ public class HLYStudyProgram {
                 String questionString = s.nextLine() + "\nA. " + s.nextLine() + "\nB. " + s.nextLine() + "\nC. " + s.nextLine() + "\nD. " + s.nextLine();
                 int correct = Integer.parseInt(s.nextLine());
                 String feedback = s.nextLine();
-                questionArray[index] = new Question(questionString, correct, "Blank");
+                questionArray[index] = new Question(questionString, correct, feedback);
+                index++;
             }
+            for (int i = 0; i < questionArray.length; i++){
+                System.out.println(questionArray[i]);
+            }
+            return questionArray;
             
         } catch (FileNotFoundException e) {
             JOptionPane.showInputDialog("null", "File not found exception");
             System.out.println("hi eddie");
+            System.out.println("Error: " + e);
+            return null;
         }
     }
     
     public static void main(String[] args) {
-        Question[] questionArray = new Question[10];
-        arrayLoader(questionArray);
+        Question[] questionArray = arrayLoader();
         
         while(true){
             String[] buttonOptions = {"Quiz", "Study Guide"};
@@ -94,6 +101,7 @@ public class HLYStudyProgram {
                     buttonOptions[0]);
             if(choice == 0){
                 quiz(questionArray);
+                //Quiz code
             }
             else if(choice == 1){
                 //Study guide code
