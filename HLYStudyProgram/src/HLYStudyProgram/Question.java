@@ -1,12 +1,13 @@
+
 package HLYStudyProgram;
 
-public class Questions {
+public class Question {
 String questionText;
 int answer;
 String feedback;
 
 
-public Questions(String questionText, int answer, String feedback){
+public Question(String questionText, int answer, String feedback){
     this.questionText = questionText;
     this.answer = answer;
 }
@@ -32,18 +33,18 @@ public void setFeedback(String feedback){
 
 public String toString(){
     String output = "";
-    output += "The question is: " + questionText + "\nThe answer is: " + answer +"\nFeedback: " + feedback;
+    output += "The question is: " + questionText + "\nThe answer is: " + answer + "\nFeedback: " + feedback;
     return output;        
 }
-public boolean equals(Questions question){
-    if (question instanceof Questions) {
-                Questions other = (Questions)question;
+public boolean equals(Question question){
+    if (question instanceof Question) {
+                Question other = (Question)question;
                 return this.questionText.equals(other.questionText) && this.answer == other.answer && this.feedback == other.feedback;
             }
             return false;
 }
-public Questions clone(){
-     return new Questions(questionText, answer, feedback);
+public Question clone(){
+     return new Question(questionText, answer, feedback);
 }
 
 }

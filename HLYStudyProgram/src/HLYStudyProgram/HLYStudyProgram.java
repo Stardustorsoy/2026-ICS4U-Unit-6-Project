@@ -12,7 +12,7 @@ import java.util.ArrayList;
  */
 public class HLYStudyProgram {
     
-    private static void quiz(Questions [] questionArray) {
+    private static void quiz(Question [] questionArray) {
         ArrayList <Integer> wrongQuestions = new ArrayList <Integer> ();
         String [] options = {"A", "B", "C", "D"};
         for(int i = 0; i < questionArray.length; i++){
@@ -39,26 +39,37 @@ public class HLYStudyProgram {
     }
 
     private static void studyNotes() {
-        String[] studyGuideOptions = {"Back"};
-        int choice = JOptionPane.showOptionDialog(null, "PUT STUDY UIDE STUFF FROM FILE",  "Study Guide", JOptionPane.DEFAULT_OPTION, JOptionPane.INFORMATION_MESSAGE, null, studyGuideOptions, studyGuideOptions[0]);
-        if(choice == 1){
-            return;
+        try {
+            File f = new File("src/HLYStudyProgram/notes.txt");
+            Scanner s = new Scanner(f);
+            String output = "";
+            
+            while(s.hasNextLine()){
+                output += s.nextLine();
+            }
+            
+            String[] studyGuideOptions = {"Back"};
+            int choice = JOptionPane.showOptionDialog(null, output,  "Study Guide", JOptionPane.DEFAULT_OPTION, JOptionPane.INFORMATION_MESSAGE, null, studyGuideOptions, studyGuideOptions[0]);
+            if(choice == 1){
+                return;
+            }
+        } catch (FileNotFoundException e) {
+            System.out.println("Error: " + e);
         }
+        
     }
     
-    public static void arrayLoader(Questions [] questionArray){
+    public static void arrayLoader(Question [] questionArray){
         try {
             File f = new File("src/HLYStudyProgram/questions.txt");
             Scanner s = new Scanner(f);
-            
-            
 
-            
             int index = 0;
             while(s.hasNextLine()){
-                String questionString = s.nextLine() + "\nA: " + s.nextLine() + "\nB: " + s.nextLine() + "\n" + s.nextLine() + "\n" + s.nextLine();
+                String questionString = s.nextLine() + "\nA. " + s.nextLine() + "\nB. " + s.nextLine() + "\nC. " + s.nextLine() + "\nD. " + s.nextLine();
                 int correct = Integer.parseInt(s.nextLine());
-                questionArray[index];
+                String feedback = s.nextLine();
+                questionArray[index] = new Question(questionString, correct, "Blank");
             }
             
         } catch (FileNotFoundException e) {
@@ -68,7 +79,7 @@ public class HLYStudyProgram {
     }
     
     public static void main(String[] args) {
-        Questions[] questionArray = new Questions[10];
+        Question[] questionArray = new Question[10];
         arrayLoader(questionArray);
         
         while(true){
@@ -82,7 +93,6 @@ public class HLYStudyProgram {
                     buttonOptions, 
                     buttonOptions[0]);
             if(choice == 0){
-                
                 quiz(questionArray);
             }
             else if(choice == 1){
@@ -91,9 +101,10 @@ public class HLYStudyProgram {
             }
             else{
                 System.exit(0);
-            }
-        }
+            }      
         
+        }
+
     }
     
     
