@@ -34,7 +34,6 @@ public class HLYStudyProgram {
             System.out.println("Error: " + e);
         }
         
-        
     }
     
     public static void arrayLoader(){
@@ -42,13 +41,13 @@ public class HLYStudyProgram {
             File f = new File("src/HLYStudyProgram/questions.txt");
             Scanner s = new Scanner(f);
             
-            Questions[] questionArray = new Questions[10];
+            Question[] questionArray = new Question[10];
             
             int index = 0;
             while(s.hasNextLine()){
                 String questionString = s.nextLine() + "\nA. " + s.nextLine() + "\nB. " + s.nextLine() + "\nC. " + s.nextLine() + "\nD. " + s.nextLine();
                 int correct = Integer.parseInt(s.nextLine());
-                questionArray[index] = new Questions(questionString, correct, "Blank");
+                questionArray[index] = new Question(questionString, correct, "Blank");
             }
             
         } catch (FileNotFoundException e) {
@@ -79,9 +78,10 @@ public class HLYStudyProgram {
             }
             else{
                 System.exit(0);
-            }
-        }
+            }      
         
+        }
+
     }
     
 }
