@@ -3,48 +3,58 @@ Software Development Life Cycle
 Super Duper Lucky Code
 Software Developer Life Cycle
 Super Dangerous Little Code
+Incorrect. Try to memorize that it's the life cycle of the development, not the developer.
 What is an example of a method of the SDLC?
 Mountain
 Tree
 Waterfall
 Pond
+Incorrect. Important to know that it's known as the waterfall because it looks like a waterfall.
 What is the correct order for the SDLC?
 Analysis, Design, Implementation, Testing, Deployment and Maintenance
 Analysis, Design, Interface, Testing, Deployment and Maintenance
 Analyze, Development, Interface, Testing, Deployment and Maintenance
 Analyze, Design, Implementation, Testing, Deployment and Maintenance
+This is just elementary software development life cycle knowledge. Know better next time.
 What stage of the SDLC takes the longest time?
 Integration
 Design
 Maintenance 
 Analysis
+Maintenance takes longest as it is over long periods of time after the program is completed.
 What is the point of planning projects beforehand?
 It guarantees that there will be no issues later
 It helps to catch flaws when they are cheaper and easier to fix
 To skip any commenting later in the project since the planning of the project is the same
 To make team collaboration easier
+The earlier you catch flaws, the cheaper and easier to fix.
 What is the point of using a Gantt chart?
 To create more works for others
 To help visualize progress 
 To schedule what has been
 To create a timeline for the project development
+It lets you plan and allocate resources to specific sections of the project.
 If a company was developing a medical device which could save lives, which of these factors before releasing the product is the most important?
 On time
 Clean code
 Solving what it was meant to do 
 Easy to maintain
+If the medical product can't perform the medical task, is it still a medical device?
 What is the purpose of the problem statement at the start of SDLC?
 To plan the class hierarchy 
 To plan the class summary boxes
 To track deadlines
 To establish the main purpose of the entire project and what it will solve
+It lays the foundation of what you're solving with the project.
 What are the benefits of using the SDLC?
 Guarantees the code will work the first time
 To collaborate worse
 To create a plan on the project which improves quality, and lowers cost
 Ensure the project will meet the demands of the customer
+The SDLC lets developers lay out a plan for every step of development, allowing for problems to be caught earlier.
 How does following the SDLC benefit a team working on a project?
 Eliminates the need for team members to talk to each other
 Defines roles and responsibilities clearly so members stay on task without any confusion
 Removes the need for a programmer to check over the code
 It doesn’t since they would likely be using GitHub
+It acts as a way of managing responsibilities and communicating with team members about their roles.
