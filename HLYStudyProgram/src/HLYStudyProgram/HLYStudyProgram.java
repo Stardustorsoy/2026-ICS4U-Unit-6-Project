@@ -22,7 +22,7 @@ public class HLYStudyProgram {
             String output = "";
             
             while(s.hasNextLine()){
-                output += s.nextLine();
+                output += s.nextLine() + "\n";
             }
             
             String[] studyGuideOptions = {"Back"};
@@ -36,7 +36,7 @@ public class HLYStudyProgram {
         
     }
     
-    public static void arrayLoader(){
+    public static Question[] arrayLoader(){
         try {
             File f = new File("src/HLYStudyProgram/questions.txt");
             Scanner s = new Scanner(f);
@@ -50,13 +50,16 @@ public class HLYStudyProgram {
                 questionArray[index] = new Question(questionString, correct, "Blank");
             }
             
+            return questionArray;
+            
         } catch (FileNotFoundException e) {
             System.out.println("Error: " + e);
+            return null;
         }
     }
     
     public static void main(String[] args) {
-        arrayLoader();
+        Question[] questionArray = arrayLoader();
         
         while(true){
             String[] buttonOptions = {"Quiz", "Study Guide"};
@@ -68,11 +71,11 @@ public class HLYStudyProgram {
                     null, 
                     buttonOptions, 
                     buttonOptions[0]);
-            if(choice == 1){
+            if(choice == 0){
                 //Quiz code
                 quiz();
             }
-            else if(choice == 2){
+            else if(choice == 1){
                 //Study guide code
                 studyNotes();
             }
